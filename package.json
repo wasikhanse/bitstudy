@@ -1,0 +1,7 @@
+{
+  "name": "bitstudy",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  }
+}

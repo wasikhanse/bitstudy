@@ -1,0 +1,292 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f7f8fa;
+  color: #192436;
+  font:
+    15px/1.55 system-ui,
+    sans-serif;
+}
+header {
+  background: white;
+  border-bottom: 1px solid #e2e6ed;
+}
+nav,
+main {
+  width: min(1120px, 92%);
+  margin: auto;
+}
+nav,
+.row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+nav {
+  height: 76px;
+  gap: 28px;
+}
+strong {
+  font-size: 22px;
+  letter-spacing: -1px;
+  margin-right: auto;
+}
+button,
+select,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+  background: white;
+  border: 1px solid #dbe1e7;
+  padding: 11px 17px;
+  border-radius: 10px;
+}
+button {
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+}
+button:hover,
+.on {
+  background: #e2f5ef;
+  color: #076456;
+  border-color: #6cc7ae;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+nav button {
+  border: none;
+  color: #566173;
+  padding: 10px;
+}
+i {
+  font-style: normal;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 11px;
+  background: #dff5ef;
+  color: #067b67;
+  font: bold 16px monospace;
+  width: 44px;
+  height: 44px;
+  flex: none;
+}
+strong i {
+  background: #087864;
+  color: white;
+  width: 36px;
+  height: 36px;
+  vertical-align: middle;
+}
+nav i {
+  border-radius: 50%;
+}
+main {
+  padding: 30px 0 80px;
+}
+.hero {
+  position: relative;
+  background: radial-gradient(circle at 78% 45%, #176156, #103739 46%, #102d31);
+  border-radius: 22px;
+  color: white;
+  overflow: hidden;
+  padding: 40px 44px;
+}
+.hero svg {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: 45%;
+}
+.hero section {
+  position: relative;
+  width: 64%;
+}
+small {
+  font-size: 12px;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: #087562;
+}
+.hero small {
+  color: #8ae5c7;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0 0 16px;
+}
+h1 {
+  font-size: clamp(30px, 4vw, 48px);
+  letter-spacing: -1.9px;
+  line-height: 1.16;
+  margin: 12px 0;
+}
+h2 {
+  font-size: 23px;
+  letter-spacing: -0.65px;
+}
+p,
+.sub {
+  color: #647082;
+}
+.hero p {
+  color: #c5dbd8;
+  margin-bottom: 25px;
+}
+.primary {
+  background: #087864;
+  color: white;
+  border-color: transparent;
+}
+.hero .primary {
+  background: #a2f5ce;
+  color: #103832;
+}
+.primary:hover,
+.hero button:hover {
+  filter: brightness(0.93);
+}
+.ghost {
+  background: transparent;
+  border-color: #70908c;
+  color: white;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1.95fr 1fr;
+  gap: 28px;
+  margin-top: 30px;
+}
+.box {
+  background: white;
+  border: 1px solid #e1e6eb;
+  border-radius: 17px;
+  padding: 24px;
+  margin-bottom: 18px;
+}
+.list {
+  padding: 0;
+  overflow: hidden;
+}
+.lesson {
+  width: 100%;
+  text-align: left;
+  border: none;
+  border-radius: 0;
+  border-bottom: 1px solid #edf0f3;
+  padding: 20px;
+  font-size: 16px;
+}
+.lesson:last-child {
+  border: 0;
+}
+.lesson:nth-child(3n + 2) i {
+  background: #ebe9ff;
+  color: #6550b8;
+}
+.lesson:nth-child(3n) i {
+  background: #fff1db;
+  color: #a96311;
+}
+.sub {
+  font-weight: 400;
+  font-size: 13px;
+  display: block;
+}
+.grow {
+  flex: 1;
+}
+.bar {
+  height: 8px;
+  border-radius: 8px;
+  background: #eef1f4;
+  margin: 16px 0;
+  overflow: hidden;
+}
+.bar div {
+  background: #14ac89;
+  height: 100%;
+}
+.wrap {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.full,
+select,
+textarea {
+  width: 100%;
+  margin: 6px 0;
+}
+aside h2 {
+  font-size: 19px;
+}
+.num {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+.narrow {
+  max-width: 800px;
+  margin: auto;
+}
+.question {
+  white-space: pre-wrap;
+  font-size: 18px;
+  overflow-wrap: anywhere;
+}
+.answer {
+  background: #effaf5;
+  padding: 18px;
+  border-radius: 12px;
+  margin: 18px 0;
+  overflow-wrap: anywhere;
+}
+img {
+  max-width: 100%;
+  display: block;
+  margin: 14px auto;
+}
+li {
+  margin: 9px 0;
+}
+summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.choice {
+  text-align: left;
+  font-size: 16px;
+}
+textarea {
+  min-height: 130px;
+}
+.clock {
+  font: bold 18px monospace;
+  color: #b45714;
+}
+button b {
+  margin-right: 12px;
+}
+details {
+  margin: 14px 0;
+}
+button.active {
+  background: #087864;
+  color: white;
+}
+aside .row button {
+  flex: 1;
+  padding: 10px 3px;
+}
+button:hover {
+  box-shadow: 0 2px 6px #1231;
+}

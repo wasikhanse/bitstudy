@@ -1,0 +1,60 @@
+@media (max-width: 850px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .hero svg {
+    opacity: 0.45;
+    width: 40%;
+    right: -9%;
+  }
+  .hero section {
+    width: 90%;
+  }
+  nav {
+    height: auto;
+    flex-wrap: wrap;
+    gap: 4px;
+    padding: 10px 0;
+  }
+  nav strong {
+    width: 80%;
+  }
+  nav > i {
+    order: -1;
+    display: none;
+  }
+  nav button {
+    padding: 8px 5px;
+    font-size: 12px;
+  }
+  .hero {
+    padding: 23px;
+  }
+  .hero section {
+    width: 100%;
+  }
+  .hero svg {
+    display: none;
+  }
+  .box:not(.list) {
+    padding: 18px;
+  }
+  .lesson {
+    padding: 15px;
+    gap: 10px;
+    font-size: 14px;
+  }
+  .hero button {
+    padding: 11px;
+    font-size: 13px;
+  }
+  main {
+    padding-top: 16px;
+  }
+  .grid {
+    gap: 0;
+  }
+  .lesson .sub {
+    font-size: 12px;
+  }
+}

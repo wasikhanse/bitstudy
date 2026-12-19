@@ -32,7 +32,7 @@ function go(j) {
     next = all.find((i) => progress[i] == null) ?? miss()[0] ?? 0;
   if (j == 0)
     show(
-      `<div class=hero>${art()}<section><small>Final exam &nbsp; / &nbsp; 8 January 2027</small><h1>Computer Organization</h1><p>13 lectures &nbsp; · &nbsp; 200 practice questions &nbsp; · &nbsp; 120-minute final</p><div class="row wrap">${btn(session ? "Resume session &nbsp; →" : d ? "Continue studying &nbsp; →" : "Start studying &nbsp; →", session ? "question()" : "lesson(" + L(next) + ")", "primary")}${btn("Take mock exam", "go(3)", "ghost")}</div></section></div><div class=grid><section><h2>Study by lecture</h2><div class="box list">${lessons
+      `<div class=hero>${art()}<section><small>Self-paced study</small><h1>Computer Organization</h1><p>13 lectures &nbsp; · &nbsp; 200 practice questions &nbsp; · &nbsp; 2 mock exams</p><div class="row wrap">${btn(session ? "Resume session &nbsp; →" : d ? "Continue studying &nbsp; →" : "Start studying &nbsp; →", session ? "question()" : "lesson(" + L(next) + ")", "primary")}${btn("Take mock exam", "go(3)", "ghost")}</div></section></div><div class=grid><section><h2>Study by lecture</h2><div class="box list">${lessons
         .map(([title], k) => {
           let n = k + 1,
             a = group(n);
@@ -69,7 +69,7 @@ function go(j) {
         btn(m + " to review", "go(4)") +
         "</div></div>" +
         quick() +
-        "<div class=box><h2>Calculation practice</h2><p>Calculations carry 40 marks. Start with place values, then try signed numbers and timing.</p>" +
+        "<div class=box><h2>Calculation practice</h2><p>Practice binary place values, signed numbers and CPU timing with step-by-step solutions.</p>" +
         btn("Practice calculations", "bank(2)") +
         "</div></aside></div>",
     );
@@ -96,14 +96,14 @@ function go(j) {
     );
   else if (j == 3)
     show(
-      "<h1>Mock exam</h1><p>Closed book · 120 minutes · 100 marks. Answers stay hidden until submission. Mark written work against the guide.</p><div class=box><small>Latest exam format</small><h2>20-question simulation</h2><p>10 multiple choice × 2 marks<br>4 short answers × 5 marks<br>4 calculations × 10 marks<br>2 practical tasks × 10 marks</p>" +
+      "<h1>Mock exam</h1><p>Closed book · 120 minutes · 100 marks. Answers stay hidden until submission. Mark written work against the guide.</p><div class=box><small>Randomized practice</small><h2>20-question simulation</h2><p>10 multiple choice × 2 marks<br>4 short answers × 5 marks<br>4 calculations × 10 marks<br>2 practical tasks × 10 marks</p>" +
         btn(
-          "Start randomized final",
+          "Start randomized mock",
           "start([10,4,4,2].flatMap((n,k)=>shuffle(all.filter(i=>type(i)==k)).slice(0,n)),120)",
           "primary",
         ) +
-        "</div><div class=box><small>Original course PDF</small><h2>35-question mock</h2><p>20 multiple choice, 5 short answers, 6 calculations and 4 practical tasks.</p>" +
-        btn("Start original mock", "start(mock,120)") +
+        "</div><div class=box><small>Fixed question set</small><h2>35-question mock</h2><p>20 multiple choice, 5 short answers, 6 calculations and 4 practical tasks.</p>" +
+        btn("Start 35-question mock", "start(mock,120)") +
         "</div>",
     );
   else
